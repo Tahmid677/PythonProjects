@@ -1,1 +1,7 @@
-print 
+print("Hello, World!")
+print("My name is Tahmid")
+print("I am 14 years old")
+print("I am from Bangladesh")
+print("I love to play football")
+print("My favorite food is shawarma")
+print("the result of 5 + 5 is", 5 + 5)
